@@ -1,0 +1,12 @@
+{
+  "name": "scribble",
+  "private": true,
+  "workspaces": ["shared", "server", "client"],
+  "scripts": {
+    "redis": "docker run -d --name scribble-redis -p 6379:6379 redis:7-alpine",
+    "dev:server": "cd server && bun run dev",
+    "dev:server2": "cd server && PORT=8082 bun run dev",
+    "dev:client": "cd client && bun run dev",
+    "typecheck": "cd server && bun run typecheck && cd ../client && bun run typecheck"
+  }
+}
