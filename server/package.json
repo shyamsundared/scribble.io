@@ -1,0 +1,23 @@
+{
+  "name": "@scribble/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@scribble/shared": "workspace:*",
+    "@anthropic-ai/sdk": "latest",
+    "@napi-rs/canvas": "latest",
+    "ioredis": "latest",
+    "ws": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/ws": "latest",
+    "typescript": "latest"
+  }
+}
